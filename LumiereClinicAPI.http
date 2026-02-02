@@ -1,0 +1,6 @@
+@LumiereClinicAPI_HostAddress = http://localhost:5083
+
+GET {{LumiereClinicAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
